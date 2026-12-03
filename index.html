@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Scrap Artist: alpha playtest</title>
+<style>
+  :root { --bg:#0b0f14; --panel:#121923; --line:#223043; --text:#d7e2ee; --dim:#8fa3b8; --accent:#4fd1e8; --warn:#e8b34f; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+  h1 { font-size: 2.4rem; letter-spacing: .04em; margin: 0 0 4px; }
+  .tag { color: var(--dim); margin: 0 0 28px; }
+  h2 { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); margin: 36px 0 10px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; }
+  .dl { display:inline-block; background: var(--accent); color:#04222a; font-weight: 700; text-decoration:none; padding: 14px 26px; border-radius: 8px; font-size: 1.1rem; }
+  .dl:hover { filter: brightness(1.1); }
+  .meta { color: var(--dim); font-size: .92rem; margin: 12px 0 0; }
+  ol, ul { padding-left: 22px; margin: 8px 0; }
+  li { margin: 6px 0; }
+  kbd { background:#1b2634; border:1px solid var(--line); border-bottom-width:2px; border-radius:5px; padding:1px 7px; font: .9em ui-monospace, Consolas, monospace; }
+  code { background:#1b2634; border-radius:4px; padding:1px 6px; font: .9em ui-monospace, Consolas, monospace; word-break: break-all; }
+  .warn { color: var(--warn); }
+  footer { color: var(--dim); font-size: .85rem; margin-top: 44px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>SCRAP ARTIST</h1>
+  <p class="tag">Alpha playtest build. You command a capital ship: give the orders, your crew fights the ship.</p>
+
+  <div class="panel">
+    <a class="dl" href="https://github.com/Barknard/scrap-artist-alpha/releases/latest/download/ScrapArtist-alpha.zip">Download for Windows</a>
+    <p class="meta">Build of 2026-12-03 &middot; about 815 MB to download, 2.1 GB unzipped &middot; nothing else to install</p>
+  </div>
+
+  <h2>What you need</h2>
+  <ul>
+    <li>Windows 10 or 11, 64-bit</li>
+    <li>A graphics card that supports DirectX 12 (most cards from the last eight years or so)</li>
+    <li>A mouse and keyboard</li>
+  </ul>
+
+  <h2>How to run it</h2>
+  <ol>
+    <li>Download the zip and unzip the whole folder somewhere (do not run it from inside the zip).</li>
+    <li>Open the folder and run <code>ScrapArtist.exe</code>.</li>
+    <li>Windows may show <span class="warn">"Windows protected your PC"</span> because the game is not signed yet. Click <b>More info</b>, then <b>Run anyway</b>.</li>
+  </ol>
+
+  <h2>The basics</h2>
+  <ul>
+    <li><b>Move:</b> right-click where you want the ship to go.</li>
+    <li><b>Target:</b> click an enemy ship, then press <b>FIRE</b> on its card.</li>
+    <li><b>Fighters:</b> <kbd>L</kbd> launches one. Use a fighter's card to send it at your target or call it home.</li>
+    <li><b>Torpedoes:</b> <kbd>7</kbd> fires every ready tube.</li>
+    <li><b>Start over:</b> <kbd>Backspace</kbd> after a fight ends.</li>
+  </ul>
+  <p class="meta">This list is short on purpose. Poke at everything; finding what is unclear is the point of the playtest.</p>
+
+  <h2>Known rough spots</h2>
+  <ul>
+    <li>Clicking torpedo fire rapidly can make the sound without a launch you can see.</li>
+    <li>Moving to a point beside or behind the ship is being reworked and can look awkward.</li>
+    <li>About one quit in eight, the game crashes silently after it has already closed. Nothing is lost.</li>
+  </ul>
+
+  <h2>Sending feedback</h2>
+  <p>Say what you were doing and what felt wrong or confusing. If you can, attach the game's log:</p>
+  <ol>
+    <li>Paste <code>%USERPROFILE%\AppData\LocalLow</code> into the File Explorer address bar.</li>
+    <li>Open the game's folder there, then <code>Scrap Artist</code>.</li>
+    <li>Send <code>Player.log</code> and the newest file in the <code>Logs</code> folder.</li>
+  </ol>
+
+  <footer>Alpha software, shared for playtesting. Please do not pass the link around.</footer>
+</main>
+</body>
+</html>
